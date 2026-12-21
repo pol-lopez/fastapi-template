@@ -20,9 +20,9 @@ dependencies = [
     "loguru>=0.8.0",
     "psutil>=7.1.1",
     "pydantic-settings>=2.16.4",
-    "redis>=8.2.0",
+    "redis>=8.2.1",
     "sqlalchemy>=2.1.10",
-    "typer>=0.29.3",
+    "typer>=0.29.4",
     "uvicorn-worker>=0.4.0",
 ]
 
@@ -34,12 +34,12 @@ packages = ["src"]
 
 [dependency-groups]
 dev = [
-    "faker>=40.69.0",
+    "faker>=40.83.0",
     "pre-commit>=4.7.0",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.0.0",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
 ]
 
 [tool.ruff]
