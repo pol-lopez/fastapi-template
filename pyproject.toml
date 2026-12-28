@@ -22,7 +22,7 @@ dependencies = [
     "pydantic-settings>=2.16.4",
     "redis>=8.2.1",
     "sqlalchemy>=2.1.10",
-    "typer>=0.29.4",
+    "typer>=0.29.5",
     "uvicorn-worker>=0.4.0",
 ]
 
